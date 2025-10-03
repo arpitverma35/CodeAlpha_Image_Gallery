@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankit's Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Image Gallery</h1>
+        <p>Images are silent storytellers that capture fleeting moments and preserve emotions words often cannot.</p>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="city">City</button>
+            <button class="filter-btn" data-filter="animals">Animals</button>
+        </div>
+
+        <div class="gallery-grid">
+            
+            <div class="gallery-item" data-category="city">
+                <img src="images/image.png" 
+                     data-full="images/image.png" 
+                     data-caption="Aapki image ka caption yahan likhein." 
+                     alt="Aapki image ka description yahan likhein.">
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/id/10/400/300" 
+                     data-full="https://picsum.photos/id/10/1200/800" 
+                     data-caption="A winding road through a forest." 
+                     alt="Forest road view">
+            </div>
+            <div class="gallery-item" data-category="animals">
+                <img src="https://picsum.photos/id/237/400/300" 
+                     data-full="https://picsum.photos/id/237/1200/800" 
+                     data-caption="A curious puppy looking at the camera." 
+                     alt="A puppy">
+            </div>
+            <div class="gallery-item" data-category="city">
+                <img src="https://picsum.photos/id/180/400/300" 
+                     data-full="https://picsum.photos/id/180/1200/800" 
+                     data-caption="Skyscrapers reaching for the clouds." 
+                     alt="Skyscrapers">
+            </div>
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/id/42/400/300" 
+                     data-full="https://picsum.photos/id/42/1200/800" 
+                     data-caption="A close-up of green leaves with water droplets." 
+                     alt="Leaves with water">
+            </div>
+            <div class="gallery-item" data-category="animals">
+                <img src="https://picsum.photos/id/433/400/300" 
+                     data-full="https://picsum.photos/id/433/1200/800" 
+                     data-caption="A fox walking in the snow." 
+                     alt="Fox in snow">
+            </div>
+             <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/id/54/400/300" 
+                     data-full="https://picsum.photos/id/54/1200/800" 
+                     data-caption="Long exposure of a pier at sunset." 
+                     alt="Pier at sunset">
+            </div>
+             <div class="gallery-item" data-category="city">
+                <img src="https://picsum.photos/id/88/400/300" 
+                     data-full="https://picsum.photos/id/88/1200/800" 
+                     data-caption="An aerial view of a bustling city." 
+                     alt="City aerial view">
+            </div>
+        </div>
+    </div>
+
+    <div id="lightbox-overlay" class="hidden">
+        <span class="close-btn">&times;</span>
+        <span class="prev-btn">&lt;</span>
+        <span class="next-btn">&gt;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Enlarged view">
+            <p id="caption"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+/* General Body & Font Styles */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* Main Container */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    text-align: center;
+}
+
+h1 {
+    color: #1c1e21;
+    margin-bottom: 0.5rem;
+}
+
+/* Filter Buttons */
+.filter-buttons {
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: 500;
+    border: 2px solid #ccc;
+    background-color: #fff;
+    color: #333;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.filter-btn:hover {
+    background-color: #e4e6eb;
+    border-color: #b0b3b8;
+}
+
+.filter-btn.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+
+/* Gallery Grid Styles */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+/* This class will be toggled by JavaScript for filtering */
+.gallery-item.hide {
+    transform: scale(0.1);
+    opacity: 0;
+    /* We use JS to set display:none after the animation ends */
+}
+
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Lightbox Styles (mostly unchanged) */
+#lightbox-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 1;
+    transition: opacity 0.3s ease-in-out;
+}
+
+#lightbox-overlay.hidden {
+    display: none;
+    opacity: 0;
+}
+
+.lightbox-content {
+    position: relative;
+    text-align: center;
+}
+
+#lightbox-img {
+    max-width: 90vw;
+    max-height: 80vh;
+    border-radius: 5px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+#caption {
+    color: #fff;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+.close-btn, .prev-btn, .next-btn {
+    position: absolute;
+    color: white;
+    font-size: 2.5rem;
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.2s ease;
+}
+
+.close-btn:hover, .prev-btn:hover, .next-btn:hover { color: #bbb; }
+.close-btn { top: 20px; right: 30px; }
+.prev-btn { top: 50%; left: 20px; transform: translateY(-50%); }
+.next-btn { top: 50%; right: 20px; transform: translateY(-50%); }
